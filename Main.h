@@ -1,12 +1,3 @@
-/*************************************************************************
-                            Main  -  description
-                             -------------------
-    début                : 20/11/2025
-    copyright            : (C) 2025 par Salah OUTTALAB & Etienne LE GALLIC
-    e-mail               : salah.outtalab@insa-lyon.fr
-                           etienne.le-gallic@insa-lyon.fr
-*************************************************************************/
-
 //---------- Interface du module <Main> (fichier Main.h) -----------------
 #if ! defined ( MAIN_H )
 #define MAIN_H
