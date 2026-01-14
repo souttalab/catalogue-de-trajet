@@ -8,7 +8,7 @@ OBJ = $(INT:.h=.o)
 
 .PHONY: clean
 
-# Pour compiler avec le traçage exécuter 'make MAP=1' (un 'make clean' peut être nécessaire)
+
 ifdef MAP
     CCFLAGS += -DMAP
 endif
