@@ -1,12 +1,3 @@
-/*************************************************************************
-                         Trajet.h  -  description
-                             -------------------
-    début                : 20/11/2025
-    copyright            : (C) 2025 par Salah OUTTALAB & Etienne LE GALLIC
-    e-mail               : salah.outtalab@insa-lyon.fr
-                           etienne.le-gallic@insa-lyon.fr
-*************************************************************************/
-
 //---------- Interface de la classe <Trajet> (fichier Trajet.h) ----------
 #if ! defined ( TRAJET_H )
 #define TRAJET_H
