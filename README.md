@@ -1,1 +1,3 @@
 # catalogue-de-trajet
+L’objectif de ce projet est de construire un catalogue de voyages en C++ capable de gérer de manière uniforme des trajets de natures différentes : le trajet simple et le trajet composé (une séquence de plusieurs trajets).
+Le cahier de charge de ce projet imposait la création d’un système à la fois flexible pour manipuler une collection hétérogène de trajets, et fiable pour opérer sans risque de fuite de mémoire. Pour atteindre ces objectifs, le travail s’est articulé autour de trois principes fondamentaux de la POO en C++ : l’héritage, le polymorphisme et une gestion de la mémoire dynamique.
