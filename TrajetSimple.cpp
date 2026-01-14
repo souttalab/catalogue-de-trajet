@@ -1,12 +1,3 @@
-/*************************************************************************
-                       TrajetSimple.cpp  -  description
-                             -------------------
-    début                : 20/11/2025
-    copyright            : (C) 2025 par Salah OUTTALAB & Etienne LE GALLIC
-    e-mail               : salah.outtalab@insa-lyon.fr
-                           etienne.le-gallic@insa-lyon.fr
-*************************************************************************/
-
 //-- Réalisation de la classe <TrajetSimple> (fichier TrajetSimple.cpp) --
 
 //---------------------------------------------------------------- INCLUDE
